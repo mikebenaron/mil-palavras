@@ -11,6 +11,8 @@ const s0=await snap(),pool=await T(`(function(){var q=fxPool(false);return q&&{d
 ok('offered on Home once the day is done',!!pool&&await p.locator('.fxstrip').count()===1,pool&&pool.n);
 ok('no Já sei, nothing graded Good',await T(`fxPool(false).all.every(function(c){var g=S.rlog.filter(function(e){return String(e[0])===String(c.i)&&e[2]===fxPool(false).d}).map(function(e){return e[1]});return !fxIsJs(S.prog[c.i])&&Math.min.apply(null,g)<3})`));
 await shot('home');await p.locator('.fxs').click();await H.tick(p,500);
+const od=await T(`FX.q.map(function(x){return x.k==='dem'?'D':x.k==='look'?'L':(fxDem(x.c)?'d':'w')}).join('')`);ok('one topic at a time: picture, its cards, then the other words',/^Dd+L+w+$/.test(od),od);
+ok('each word says why it is there',await T(`(function(){var l=FX.q.filter(function(x){return x.k==='look'})[0].cs,g={};S.rlog.forEach(function(e){if(e[2]===FX.day&&e[1]===1)g[e[0]]=1});return l.every(function(c){return !!g[c.i]===!!FX.again[c.i]})})()`));
 let steps=0,dump=[],rounds=0,seen={},first=true,wrongs=0,ov=[];
 const box=async tag=>{const o=await p.evaluate(()=>{const r=[];document.querySelectorAll('.fx button,.fx p,.fx h2,.fx input,.fxz b,.fxz span').forEach(e=>{const q=e.getBoundingClientRect();if(q.width&&(q.left<-1||q.right>innerWidth+1||e.scrollWidth>e.clientWidth+2&&getComputedStyle(e).display!=='inline'))r.push(e.className+':'+e.innerText.slice(0,40))});if(document.documentElement.scrollWidth>innerWidth+1)r.push('page');return r});if(o.length)ov.push(tag,...o)};
 const kinds={};

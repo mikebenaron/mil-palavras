@@ -106,3 +106,4 @@ The tests use a pretend account and never touch the real one.
 | 2026-12-26 | `1798294736-9fd2` | F17–F19: meaning on card backs, clearer demonstratives, Duarte for ten unrecorded answers |
 | 2026-12-26 | `1798310116-cf14` | Microphone allowed; asked for from a tap (F21) |
 | 2026-12-26 | `1798316603-d27b` | "Fix today's tricky ones": an activity made from the day's Hard and Again cards (F22) |
+| 2026-12-26 | `1798324594-cf02` | Tricky ones: one topic at a time, each word labelled Again or Hard (F23) |
