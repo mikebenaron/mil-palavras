@@ -5,6 +5,11 @@ Live at **https://milpalavras.app** (GitHub Pages, apex domain + `www` CNAME).
 
 ## Hard rules
 
+0. **Check every change against `FEEDBACK.md`**, and add an entry there for
+   every new piece of feedback from the owner (what was said, the rule, where
+   it's enforced). It is the running list of things to keep checking across
+   the whole app.
+
 1. **European Portuguese only. Never Brazilian.** This is the entire point of
    the app. Check EU-PT markers: *comboio / autocarro / casa de banho /
    pequeno-almoço*, `estar a + infinitive` (never the gerund), enclitic
