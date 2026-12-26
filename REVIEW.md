@@ -79,11 +79,9 @@ screen readers, real download times, the source of the connector.
 
 ## Waiting on the owner
 
-The owner will answer these from the laptop on the evening of 2026-12-26. Do nothing on them before that.
+- **Leftover episode pieces: approved for deletion, not deleted yet.** 664 of the 667 `*-pN.mp3` files (446.6 MB) add up byte for byte to their finished episode. The 3 `mp-pod4-pN` files (3 MB) match no finished episode: keep. Deletion must go through the Storage API; the database blocks direct deletes and they would leave the files behind.
 
-- Audio storage is over the free plan's 1 GB; about 430 MB is leftover episode pieces already joined.
-- The microphone is not allowed on the artifact, so speaking practice cannot score.
-- Re-recording the two episode lines above.
+Decided on 2026-12-26: microphone **yes** (done). Re-recording the lines in episodes 12 and 33 **no**, minor; don't ask again.
 
 ## Running the tests
 
@@ -104,3 +102,4 @@ The tests use a pretend account and never touch the real one.
 | 2026-12-26 | `1798289854-b566` | reviewed |
 | 2026-12-26 | `1798294259-249c` | all fixes above |
 | 2026-12-26 | `1798294736-9fd2` | F17–F19: meaning on card backs, clearer demonstratives, Duarte for ten unrecorded answers |
+| 2026-12-26 | `1798310116-cf14` | Microphone allowed; asked for from a tap (F21) |
