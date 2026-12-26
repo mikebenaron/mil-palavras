@@ -79,6 +79,8 @@ screen readers, real download times, the source of the connector.
 
 ## Waiting on the owner
 
+The owner will answer these from the laptop on the evening of 2026-12-26. Do nothing on them before that.
+
 - Audio storage is over the free plan's 1 GB; about 430 MB is leftover episode pieces already joined.
 - The microphone is not allowed on the artifact, so speaking practice cannot score.
 - Re-recording the two episode lines above.
@@ -101,3 +103,4 @@ The tests use a pretend account and never touch the real one.
 |---|---|---|
 | 2026-12-26 | `1798289854-b566` | reviewed |
 | 2026-12-26 | `1798294259-249c` | all fixes above |
+| 2026-12-26 | `1798294736-9fd2` | F17–F19: meaning on card backs, clearer demonstratives, Duarte for ten unrecorded answers |
