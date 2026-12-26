@@ -79,7 +79,9 @@ screen readers, real download times, the source of the connector.
 
 ## Waiting on the owner
 
-- **Leftover episode pieces: approved for deletion, not deleted yet.** 664 of the 667 `*-pN.mp3` files (446.6 MB) add up byte for byte to their finished episode. The 3 `mp-pod4-pN` files (3 MB) match no finished episode: keep. Deletion must go through the Storage API; the database blocks direct deletes and they would leave the files behind.
+Nothing.
+
+Leftover episode pieces: 664 files (446.6 MB) deleted on 2026-12-26 through a one-time `cleanup-episode-parts` function, now switched off. The 3 `mp-pod4-pN` files match no finished episode and were kept.
 
 Decided on 2026-12-26: microphone **yes** (done). Re-recording the lines in episodes 12 and 33 **no**, minor; don't ask again.
 
