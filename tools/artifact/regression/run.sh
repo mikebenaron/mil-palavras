@@ -14,6 +14,6 @@ for i in 8 9 10; do one t$i node t$i.cjs .. & done; batch
 one t11 node t11.cjs .. & one t20 node t20.cjs .. & one nav node nav.cjs & batch
 one last node last.cjs & one new node new.cjs & one ux node ux.cjs & one drill node drill.cjs & batch
 for w in A B C; do one two$w node two.cjs $w & done; batch
-one card node card.cjs & one mic node mic.cjs & one fix node fix.cjs & one twoD node two.cjs D & one threeD node three.cjs D & one sync node sync.cjs ../app.html & batch
+one card node card.cjs & one mic node mic.cjs & one fix node fix.cjs & one miss node miss.cjs & one twoD node two.cjs D & one threeD node three.cjs D & one sync node sync.cjs ../app.html & batch
 if [ -n "$THREE_DIR" ]; then for s in a b c; do one lab_$s node lab/lab.cjs $s & done; batch; for s in d e f; do one lab_$s node lab/lab.cjs $s & done; batch; fi
 grep -l FAIL *.log
