@@ -109,3 +109,4 @@ The tests use a pretend account and never touch the real one.
 | 2026-12-26 | `1798324594-cf02` | Tricky ones: one topic at a time, each word labelled Again or Hard (F23) |
 | 2026-12-28 | `1798448635-67ff` | After a missed day: streak reads 0, tricky ones still offered for a week (F24) |
 | 2026-12-29 | `1798582792-3be4` | Real sentences instead of grammar labels on 57 cards; missing literal readings added (F25, F26) |
+| 2026-12-31 | `1798675718-7e4f` | Your tricky words: one standing list, 8 a round (F27) |
